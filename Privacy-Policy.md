@@ -2,7 +2,7 @@ This document refers to DuinoApp, formerly known as Chromeduino.
 
 # Privacy Policy
 
-We don't keep user data, nadda, zip, zilch.
+_**We don't keep user data, nadda, zip, zilch.**_
 
 ## Where is my code and such stored?
 
@@ -14,7 +14,7 @@ Compile servers will display their country/region, data stored on these servers 
 
 ## Usage Metrics
 
-We do track usage data when you compile/access the site, but this is limited to information like when the request was made, how long it took, which country did it come from. We do not collect any kind of personal, identifiable, or trackable data. This information is required to ensure we have enough resources in the right places.
+We do track usage data when you compile/access the site, but this is limited to information like when the request was made, how long it took, and which country did it come from. We do not collect any kind of personal, identifiable, or trackable data. This information is required to ensure we have enough resources in the right places.
 
 These usage metrics are collected by Cloudflare and Amazon Web Service (AWS).
 
@@ -22,15 +22,15 @@ These usage metrics are collected by Cloudflare and Amazon Web Service (AWS).
 
 DuinoApp runs its own official first-party compile servers and will recommend these by default. These first-party compile servers can be identified by using the duino.app domain. e.g. compile.duino.app or legacy.duino.app
 
-The application does however allow for third-party compile servers, either listed privately or publically by awesome community members. Duino App takes no responsibility for these third-party compile servers and any data they may collect or retain. It should not be assumed that they adhere to this document.
+However, the application does allow for third-party compile servers, either listed privately or publically by awesome community members. Duino App takes no responsibility for these third-party compile servers and any data they may collect or retain. It should not be assumed that they adhere to this privacy policy.
 
 ## Exterior Linked Services
 
-Services mentioned here are linked via the application but are not integral parts, nor does a user have to interact with them. We will not send any data to these services, you may choose to give information to these services at your own risk and that information will be subject to their own privacy policy.
+Services mentioned here are linked via the application but are not integral parts, nor does a user have to interact with them. We will not send any data to these services, you may choose to give information to these services at your own risk and that information will be subject to the privacy policy of those services.
 
 The developer collects donations for this application through "Buy Me A Coffee", [as found here](https://www.buymeacoffee.com/mrfrase3) (Feel free to buy me one ;)) Their privacy policy can be found at https://www.buymeacoffee.com/privacy-policy 
 
-DuinoApp has a discord server that allows users of the application to connect through a community. Their privacy policy can be found at https://discord.com/privacy
+DuinoApp has a Discord server that allows users of the application to connect through a community. Their privacy policy can be found at https://discord.com/privacy
 
 ## Hosting/Development Services Used
 
