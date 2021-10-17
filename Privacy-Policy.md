@@ -30,7 +30,7 @@ Services mentioned here are linked via the application but are not integral part
 
 The developer collects donations for this application through "Buy Me A Coffee", [as found here](https://www.buymeacoffee.com/mrfrase3) (Feel free to buy me one ;)) Their privacy policy can be found at https://www.buymeacoffee.com/privacy-policy 
 
-DuinoApp has a Discord server that allows users of the application to connect through a community. Their privacy policy can be found at https://discord.com/privacy
+DuinoApp has a [Discord server](https://discord.gg/FKQp7N4) that allows users of the application to connect through a community. Their privacy policy can be found at https://discord.com/privacy
 
 ## Hosting/Development Services Used
 
@@ -44,6 +44,8 @@ For Transparency, the following hosting/development providers used by Duino App 
 * Discord - Community Discussions.
 
 ## Updates
+Advanced warning of updates to the Privacy Policy will be posted in the Discord Community.
 
 ### 2021-10-17 - Duino.app v3.3.1
 - Switched main compile server hosting from AWS to Google Cloud. This has no impact on the level of personal data we retain, which is still zero.
+- Add information about update notices.
