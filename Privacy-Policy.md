@@ -16,7 +16,7 @@ Compile servers will display their country/region, data stored on these servers 
 
 We do track usage data when you compile/access the site, but this is limited to information like when the request was made, how long it took, and which country did it come from. We do not collect any kind of personal, identifiable, or trackable data. This information is required to ensure we have enough resources in the right places.
 
-These usage metrics are collected by Cloudflare and Amazon Web Service (AWS).
+These usage metrics are collected by Cloudflare and Amazon Web Service (AWS), and Google Cloud.
 
 ## Third-Party Compile Servers
 
@@ -37,7 +37,13 @@ DuinoApp has a Discord server that allows users of the application to connect th
 For Transparency, the following hosting/development providers used by Duino App are:
 * GitHub - Code storage, management, and governance.
 * GitHub Pages - Hosting the client application.
-* AWS - Compile Server Hosting.
+* AWS - Former Compile Server Hosting.
+* Google Cloud Run - Current Compile Server Hosting.
 * Cloudflare - DNS services and CDN hosting and Certificate management.
 * Buy Me A Coffee - Donations.
 * Discord - Community Discussions.
+
+## Updates
+
+### 2021-10-17 - Duino.app v3.3.1
+- Switched main compile server hosting from AWS to Google Cloud. This has no impact on the level of personal data we retain, which is still zero.
